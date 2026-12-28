@@ -98,7 +98,7 @@ Contributions are welcome: bug reports, hardware test results, documentation, de
 
 ## Sponsorship & partnerships
 
-Asima OS is free and open source, built without advertising, tracking or accounts. The project currently does not accept donations.
+Asima OS is free and open source, built without advertising, tracking or accounts. The project currently does not accept donations, and does not ask for them. Please do not send money to anyone claiming to collect donations for Asima OS.
 
 For sponsorship, partnership, media or commercial enquiries, contact **official.asimaos@gmail.com**. Public sponsorship options will be announced on the website when available.
 
