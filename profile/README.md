@@ -13,9 +13,10 @@ A free, open-source, immutable Linux operating system for everyday use, gaming a
 [![Website](https://img.shields.io/badge/Website-asimaos.pages.dev-0A6CD6?style=for-the-badge\&logo=cloudflare\&logoColor=white)](https://asimaos.pages.dev/)
 [![License](https://img.shields.io/badge/License-GPL--3.0--or--later-0A6CD6?style=for-the-badge)](https://github.com/asimaos/asimaos/blob/main/LICENSE)
 [![GitHub](https://img.shields.io/badge/GitHub-asimaos-0E1015?style=for-the-badge\&logo=github\&logoColor=white)](https://github.com/asimaos)
+[![Discord](https://img.shields.io/badge/Discord-join-0A6CD6?style=for-the-badge\&logo=discord\&logoColor=white)](https://discord.gg/Txb2bVkjtf)
 [![GitHub stars](https://img.shields.io/github/stars/asimaos/asimaos?style=for-the-badge\&color=0A6CD6\&logo=github\&logoColor=white)](https://github.com/asimaos/asimaos/stargazers)
 
-[Website](https://asimaos.pages.dev/) · [Download & Important Updates](https://asimaos.pages.dev/download/) · [Documentation](https://asimaos.pages.dev/guides/) · [News](https://asimaos.pages.dev/news/) · [Roadmap](https://github.com/asimaos/asimaos/blob/main/asimaos-main/docs/roadmap.md)
+[Website](https://asimaos.pages.dev/) · [Download & Important Updates](https://asimaos.pages.dev/download/) · [Documentation](https://asimaos.pages.dev/guides/) · [News](https://asimaos.pages.dev/news/) · [Discord](https://discord.gg/Txb2bVkjtf) · [Roadmap](https://github.com/asimaos/asimaos/blob/main/asimaos-main/docs/roadmap.md)
 
 </div>
 
@@ -90,7 +91,7 @@ Asima OS is free software under the **GPL-3.0-or-later**. The source code, archi
 
 Contributions are welcome: bug reports, hardware test results, documentation, design feedback, translations, and code.
 
-- Ask and discuss in [GitHub Discussions](https://github.com/asimaos/asimaos/discussions).
+- Ask quick questions on the [Asima OS Discord server](https://discord.gg/Txb2bVkjtf) or discuss in [GitHub Discussions](https://github.com/asimaos/asimaos/discussions).
 - Report bugs with [GitHub Issues](https://github.com/asimaos/asimaos/issues).
 - Report security problems privately through the [security policy](https://github.com/asimaos/asimaos/blob/main/SECURITY.md).
 - Read [CONTRIBUTING.md](https://github.com/asimaos/asimaos/blob/main/CONTRIBUTING.md) before making a change.
@@ -109,6 +110,7 @@ For sponsorship, partnership, media or commercial enquiries, contact **official.
 - **RSS:** [asimaos.pages.dev/news/rss.xml](https://asimaos.pages.dev/news/rss.xml)
 - **Asima Hub:** [github.com/asimaos/asimaos-hub](https://github.com/asimaos/asimaos-hub)
 - **GitHub organisation:** [github.com/asimaos](https://github.com/asimaos)
+- **Discord community:** [discord.gg/Txb2bVkjtf](https://discord.gg/Txb2bVkjtf)
 
 <div align="center">
 
