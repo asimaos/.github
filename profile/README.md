@@ -11,12 +11,12 @@
 A free, open-source, immutable Linux operating system for everyday use, gaming and software development.
 
 [![Website](https://img.shields.io/badge/Website-asimaos.pages.dev-0A6CD6?style=for-the-badge\&logo=cloudflare\&logoColor=white)](https://asimaos.pages.dev/)
-[![License](https://img.shields.io/badge/License-GPL--3.0--or--later-0A6CD6?style=for-the-badge)](https://github.com/asimaos/asimaos/blob/main/LICENSE)
+[![License](https://img.shields.io/badge/License-GPL--3.0--or--later-0A6CD6?style=for-the-badge)](https://github.com/asimaos/asimaos-kde/blob/main/LICENSE)
 [![GitHub](https://img.shields.io/badge/GitHub-asimaos-0E1015?style=for-the-badge\&logo=github\&logoColor=white)](https://github.com/asimaos)
 [![Discord](https://img.shields.io/badge/Discord-join-0A6CD6?style=for-the-badge\&logo=discord\&logoColor=white)](https://discord.gg/CC78snXd7w)
-[![GitHub stars](https://img.shields.io/github/stars/asimaos/asimaos?style=for-the-badge\&color=0A6CD6\&logo=github\&logoColor=white)](https://github.com/asimaos/asimaos/stargazers)
+[![GitHub stars](https://img.shields.io/github/stars/asimaos/asimaos-kde?style=for-the-badge\&color=0A6CD6\&logo=github\&logoColor=white)](https://github.com/asimaos/asimaos-kde/stargazers)
 
-[Website](https://asimaos.pages.dev/) · [Download & Important Updates](https://asimaos.pages.dev/download/) · [Documentation](https://asimaos.pages.dev/guides/) · [News](https://asimaos.pages.dev/news/) · [Discord](https://discord.gg/CC78snXd7w) · [Roadmap](https://github.com/asimaos/asimaos/blob/main/asimaos-main/docs/roadmap.md)
+[Website](https://asimaos.pages.dev/) · [Download & Important Updates](https://asimaos.pages.dev/download/) · [Documentation](https://asimaos.pages.dev/guides/) · [News](https://asimaos.pages.dev/news/) · [Discord](https://discord.gg/CC78snXd7w) · [Roadmap](https://github.com/asimaos/asimaos-kde/blob/main/docs/roadmap.md)
 
 </div>
 
@@ -49,19 +49,20 @@ It is built from Arch Linux packages pinned to a tested snapshot, with a modern 
 | **Asima OS Cosmic** | COSMIC | A calm, consistent desktop on the same kernel and base as Asima OS, built Rust-first as its own product tree. |
 | **Asima Hub** | Optional companion | Download an edition, write and verify the USB stick, and fetch updates — for this computer or another one. |
 
-Both editions share the same foundation: the immutable system, signed offline updates, automatic fallback, encryption, Secure Boot, Rescue and the Asima OS apps.
+Both editions share the same foundation: the immutable system, signed offline updates, automatic fallback, encryption, Secure Boot, Rescue and the Asima OS apps. Each is its own repository with its own builder and test tree: [`asimaos-kde`](https://github.com/asimaos/asimaos-kde) and [`asimaos-cosmic`](https://github.com/asimaos/asimaos-cosmic).
 
 ## Explore the project
 
 | Repository | What it is |
 | --- | --- |
-| [**asimaos/asimaos**](https://github.com/asimaos/asimaos) | The operating system: both editions, the shared builder, test tree, system files, documentation and project decisions. |
+| [**asimaos/asimaos-kde**](https://github.com/asimaos/asimaos-kde) | Asima OS (KDE): its apps, services, builder, test tree, system files, documentation and project decisions. |
+| [**asimaos/asimaos-cosmic**](https://github.com/asimaos/asimaos-cosmic) | Asima OS Cosmic: its Rust-first apps and services, its own builder and test tree, system files and documentation. |
 | [**asimaos/asimaos-hub**](https://github.com/asimaos/asimaos-hub) | Asima Hub: the optional companion app for downloads, USB writing and updates, available for Linux and Windows. |
 | [**asimaos/asimaos-website**](https://github.com/asimaos/asimaos-website) | The Asima OS website, guides, news, release facts and signed Hub feed. |
 
 ## Get Asima OS
 
-> **Important update:** users on any build before `2027.01.02` must update to `2027.01.02` first. Later `YYYY.MM.N` updates are supported only by the updater in `2027.01.02`.
+> **Important update:** users on any build before `2027.01.02` must update to `2027.01.02` first. `YYYY.MM.N` updates from `2027.01.03` onward are supported only by the updater in `2027.01.02` or later.
 
 - **[Download & Important Updates](https://asimaos.pages.dev/download/)** — current update files, verification keys and upcoming releases.
 - **[SourceForge](https://sourceforge.net/projects/asima-os/files/)** — primary release files.
@@ -76,26 +77,27 @@ Asima OS is free software under the **GPL-3.0-or-later**. The source code, archi
 
 | Read | Link |
 | --- | --- |
-| Architecture | [asimaos-main/docs/architecture.md](https://github.com/asimaos/asimaos/blob/main/asimaos-main/docs/architecture.md) |
-| Goals & decisions | [asimaos-main/docs/decisions.md](https://github.com/asimaos/asimaos/blob/main/asimaos-main/docs/decisions.md) |
-| Roadmap | [asimaos-main/docs/roadmap.md](https://github.com/asimaos/asimaos/blob/main/asimaos-main/docs/roadmap.md) |
-| What works today | [asimaos-main/docs/status.md](https://github.com/asimaos/asimaos/blob/main/asimaos-main/docs/status.md) |
-| Build instructions | [asimaos-main/docs/building.md](https://github.com/asimaos/asimaos/blob/main/asimaos-main/docs/building.md) |
-| Governance | [GOVERNANCE.md](https://github.com/asimaos/asimaos/blob/main/GOVERNANCE.md) |
-| Contributing | [CONTRIBUTING.md](https://github.com/asimaos/asimaos/blob/main/CONTRIBUTING.md) |
-| Code of conduct | [CODE_OF_CONDUCT.md](https://github.com/asimaos/asimaos/blob/main/CODE_OF_CONDUCT.md) |
-| Security policy | [SECURITY.md](https://github.com/asimaos/asimaos/blob/main/SECURITY.md) |
-| Credits | [CREDITS.md](https://github.com/asimaos/asimaos/blob/main/CREDITS.md) |
+| Architecture | [docs/architecture.md](https://github.com/asimaos/asimaos-kde/blob/main/docs/architecture.md) |
+| Goals & decisions | [docs/decisions.md](https://github.com/asimaos/asimaos-kde/blob/main/docs/decisions.md) |
+| Roadmap | [docs/roadmap.md](https://github.com/asimaos/asimaos-kde/blob/main/docs/roadmap.md) |
+| What works today (KDE) | [docs/status.md](https://github.com/asimaos/asimaos-kde/blob/main/docs/status.md) |
+| What works today (Cosmic) | [docs/status.md](https://github.com/asimaos/asimaos-cosmic/blob/main/docs/status.md) |
+| Build instructions | [KDE](https://github.com/asimaos/asimaos-kde/blob/main/docs/building.md) · [Cosmic](https://github.com/asimaos/asimaos-cosmic/blob/main/docs/building.md) |
+| Governance | [GOVERNANCE.md](https://github.com/asimaos/asimaos-kde/blob/main/GOVERNANCE.md) |
+| Contributing | [CONTRIBUTING.md](https://github.com/asimaos/asimaos-kde/blob/main/CONTRIBUTING.md) |
+| Code of conduct | [CODE_OF_CONDUCT.md](https://github.com/asimaos/asimaos-kde/blob/main/CODE_OF_CONDUCT.md) |
+| Security policy | [SECURITY.md](https://github.com/asimaos/asimaos-kde/blob/main/SECURITY.md) |
+| Credits | [CREDITS.md](https://github.com/asimaos/asimaos-kde/blob/main/CREDITS.md) |
 
 ## Contributing
 
 Contributions are welcome: bug reports, hardware test results, documentation, design feedback, translations, and code.
 
-- Ask quick questions on the [Asima OS Discord server](https://discord.gg/CC78snXd7w) or discuss in [GitHub Discussions](https://github.com/asimaos/asimaos/discussions).
-- Report bugs with [GitHub Issues](https://github.com/asimaos/asimaos/issues).
-- Report security problems privately through the [security policy](https://github.com/asimaos/asimaos/blob/main/SECURITY.md).
-- Read [CONTRIBUTING.md](https://github.com/asimaos/asimaos/blob/main/CONTRIBUTING.md) before making a change.
-- Everyone is expected to follow the [Code of Conduct](https://github.com/asimaos/asimaos/blob/main/CODE_OF_CONDUCT.md).
+- Ask quick questions on the [Asima OS Discord server](https://discord.gg/CC78snXd7w) or discuss in [GitHub Discussions](https://github.com/asimaos/asimaos-kde/discussions).
+- Report bugs with [GitHub Issues](https://github.com/asimaos/asimaos-kde/issues).
+- Report security problems privately through the [security policy](https://github.com/asimaos/asimaos-kde/blob/main/SECURITY.md).
+- Read [CONTRIBUTING.md](https://github.com/asimaos/asimaos-kde/blob/main/CONTRIBUTING.md) before making a change.
+- Everyone is expected to follow the [Code of Conduct](https://github.com/asimaos/asimaos-kde/blob/main/CODE_OF_CONDUCT.md).
 
 ## Sponsorship & partnerships
 
